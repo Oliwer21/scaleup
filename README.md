@@ -10,11 +10,11 @@ Instrukcja uruchomienia do sekcji GitHub Releases
 
 🇵🇱 Jak uruchomić grę
 
-Gra nie wymaga instalowania żadnych dodatkowych programów ani środowiska .NET — wystarczy pobrać odpowiednią paczkę:
+Gra nie wymaga instalowania żadnych dodatkowych programów ani środowiska .NET - wystarczy pobrać odpowiednią paczkę:
 
 Windows: ScaleUp-Windows.zip
 
-macOS (Apple Silicon — M1/M2/M3/M4): ScaleUp-macOS-AppleSilicon.zip
+macOS (Apple Silicon - M1/M2/M3/M4): ScaleUp-macOS-AppleSilicon.zip
 
 macOS (procesor Intel): ScaleUp-macOS-Intel.zip
 
@@ -48,11 +48,11 @@ Pełny ekran: Klawisz F11 (na macOS: Fn + F11). Pauza: ESC.
 
 🇬🇧 How to Run
 
-No additional runtime or .NET installation is required — just download the package matching your system:
+No additional runtime or .NET installation is required - just download the package matching your system:
 
 Windows: ScaleUp-Windows.zip
 
-macOS (Apple Silicon — M1/M2/M3/M4): ScaleUp-macOS-AppleSilicon.zip
+macOS (Apple Silicon - M1/M2/M3/M4): ScaleUp-macOS-AppleSilicon.zip
 
 macOS (Intel): ScaleUp-macOS-Intel.zip
 
