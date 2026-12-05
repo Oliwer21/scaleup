@@ -6,7 +6,7 @@ Scale Up! to interaktywna gra edukacyjna do treningu harmonii funkcyjnej, słuch
 
 Scale Up! is an interactive music training game designed to build functional harmony skills, ear training, and muscle memory on a MIDI keyboard. Climb the tower by playing requested chord functions (I–VII) across all 24 major and minor keys, featuring customizable key modulation, inversion-aware audio synthesis, and interactive scale and chord hints.
 
-Instrukcja uruchomienia do sekcji GitHub Releases
+============================
 
 🇵🇱 Jak uruchomić grę
 
@@ -49,7 +49,7 @@ Brak klawiatury MIDI: Możesz grać na klawiaturze komputera klawiszami 1–7 (s
 
 Pełny ekran: Klawisz F11 (na macOS: Fn + F11). Pauza: ESC.
 
-
+============================
 
 🇬🇧 How to Run
 
