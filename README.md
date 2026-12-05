@@ -18,6 +18,7 @@ macOS (Apple Silicon - M1/M2/M3/M4): ScaleUp-macOS-AppleSilicon.zip
 
 macOS (procesor Intel): ScaleUp-macOS-Intel.zip
 
+
 1. Windows:
 
 Rozpakuj pobrane archiwum .zip do dowolnego folderu.
@@ -25,6 +26,7 @@ Rozpakuj pobrane archiwum .zip do dowolnego folderu.
 Uruchom plik ScaleUp.exe.
 
 Uwaga: Jeśli pojawi się niebieskie okno Windows Defender SmartScreen, kliknij Więcej informacji → Uruchom mimo to.
+
 
 2. macOS:
 
@@ -38,6 +40,7 @@ Bash
 chmod +x ScaleUp && xattr -cr ScaleUp
 a następnie uruchom grę kliknięciem.
 
+
 Sterowanie:
 
 Klawiatura USB-MIDI: Podłącz przed uruchomieniem gry lub kliknij Odśwież w menu głównym.
@@ -45,6 +48,8 @@ Klawiatura USB-MIDI: Podłącz przed uruchomieniem gry lub kliknij Odśwież w m
 Brak klawiatury MIDI: Możesz grać na klawiaturze komputera klawiszami 1–7 (stopnie skali) lub Spacją (zadany akord).
 
 Pełny ekran: Klawisz F11 (na macOS: Fn + F11). Pauza: ESC.
+
+
 
 🇬🇧 How to Run
 
@@ -56,6 +61,7 @@ macOS (Apple Silicon - M1/M2/M3/M4): ScaleUp-macOS-AppleSilicon.zip
 
 macOS (Intel): ScaleUp-macOS-Intel.zip
 
+
 1. Windows:
 
 Extract the downloaded .zip archive to any folder.
@@ -63,6 +69,7 @@ Extract the downloaded .zip archive to any folder.
 Double-click ScaleUp.exe.
 
 Note: If Windows Defender SmartScreen appears, click More info → Run anyway.
+
 
 2. macOS:
 
@@ -75,6 +82,7 @@ Tip: If macOS still blocks the executable, open Terminal inside the extracted fo
 Bash
 chmod +x ScaleUp && xattr -cr ScaleUp
 then double-click ScaleUp to launch.
+
 
 Controls:
 
